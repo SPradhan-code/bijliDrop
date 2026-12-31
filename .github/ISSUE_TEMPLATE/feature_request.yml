@@ -1,0 +1,22 @@
+name: Feature request (SRS change proposal)
+description: Propose a change or addition to the approved SRS
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed requirement
+      description: All new features require project-owner approval before implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why is this needed?
+    validations:
+      required: true
+  - type: textarea
+    id: platforms
+    attributes:
+      label: Platform impact
+      description: Describe compatibility on Android, iOS, and Windows.

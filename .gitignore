@@ -1,0 +1,54 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ / Android Studio / VS Code
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+coverage/
+
+# Android signing & local config (NEVER commit secrets)
+android/key.properties
+android/local.properties
+**/*.jks
+**/*.keystore
+
+# iOS signing & CocoaPods
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+**/*.p12
+**/*.mobileprovision
+
+# Windows build artifacts & signing
+windows/flutter/ephemeral/
+**/*.pfx
+**/*.cer
+
+# Local environment / secrets
+.env
+.env.*
+*.pem
+*.key
